@@ -1,0 +1,3810 @@
+{
+  "training_history": [
+    {
+      "generation": 180,
+      "fitness": 880,
+      "shifts_per_emp": [
+        9,
+        10,
+        10,
+        9,
+        8,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:55:56.428649"
+    },
+    {
+      "generation": 190,
+      "fitness": 880,
+      "shifts_per_emp": [
+        9,
+        10,
+        10,
+        9,
+        8,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:55:57.796247"
+    },
+    {
+      "generation": 200,
+      "fitness": 880,
+      "shifts_per_emp": [
+        9,
+        10,
+        10,
+        9,
+        8,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:55:59.159609"
+    },
+    {
+      "generation": 210,
+      "fitness": 880,
+      "shifts_per_emp": [
+        9,
+        10,
+        10,
+        9,
+        8,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:00.523309"
+    },
+    {
+      "generation": 220,
+      "fitness": 890,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:01.852249"
+    },
+    {
+      "generation": 230,
+      "fitness": 900,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:03.213359"
+    },
+    {
+      "generation": 240,
+      "fitness": 900,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:04.559238"
+    },
+    {
+      "generation": 250,
+      "fitness": 900,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:05.915343"
+    },
+    {
+      "generation": 260,
+      "fitness": 900,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:07.264321"
+    },
+    {
+      "generation": 270,
+      "fitness": 910,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:08.631210"
+    },
+    {
+      "generation": 280,
+      "fitness": 910,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:09.970368"
+    },
+    {
+      "generation": 290,
+      "fitness": 910,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:11.316541"
+    },
+    {
+      "generation": 300,
+      "fitness": 910,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:12.664892"
+    },
+    {
+      "generation": 310,
+      "fitness": 910,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:14.008997"
+    },
+    {
+      "generation": 320,
+      "fitness": 910,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:15.355098"
+    },
+    {
+      "generation": 330,
+      "fitness": 910,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:16.726577"
+    },
+    {
+      "generation": 340,
+      "fitness": 910,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:18.084666"
+    },
+    {
+      "generation": 350,
+      "fitness": 910,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:19.401856"
+    },
+    {
+      "generation": 360,
+      "fitness": 910,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:20.746577"
+    },
+    {
+      "generation": 370,
+      "fitness": 910,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        9,
+        9,
+        10
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:22.093303"
+    },
+    {
+      "generation": 380,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:23.421981"
+    },
+    {
+      "generation": 390,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:24.751753"
+    },
+    {
+      "generation": 400,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:26.089333"
+    },
+    {
+      "generation": 410,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:27.427829"
+    },
+    {
+      "generation": 420,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:28.782411"
+    },
+    {
+      "generation": 430,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:30.141800"
+    },
+    {
+      "generation": 440,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:31.467477"
+    },
+    {
+      "generation": 450,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:32.790563"
+    },
+    {
+      "generation": 460,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:34.134335"
+    },
+    {
+      "generation": 470,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:35.494315"
+    },
+    {
+      "generation": 480,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:36.832363"
+    },
+    {
+      "generation": 490,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:38.185894"
+    },
+    {
+      "generation": 500,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:39.522420"
+    },
+    {
+      "generation": 510,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:40.871736"
+    },
+    {
+      "generation": 520,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:42.206181"
+    },
+    {
+      "generation": 530,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:43.560141"
+    },
+    {
+      "generation": 540,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:44.914100"
+    },
+    {
+      "generation": 550,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:46.248404"
+    },
+    {
+      "generation": 560,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:47.602879"
+    },
+    {
+      "generation": 570,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:48.967861"
+    },
+    {
+      "generation": 580,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:50.325905"
+    },
+    {
+      "generation": 590,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:51.689047"
+    },
+    {
+      "generation": 600,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:53.045411"
+    },
+    {
+      "generation": 610,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:54.416913"
+    },
+    {
+      "generation": 620,
+      "fitness": 920,
+      "shifts_per_emp": [
+        10,
+        9,
+        8,
+        10,
+        10,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:55.777087"
+    },
+    {
+      "generation": 630,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:57.115749"
+    },
+    {
+      "generation": 640,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:58.458173"
+    },
+    {
+      "generation": 650,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:56:59.819047"
+    },
+    {
+      "generation": 660,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:01.157224"
+    },
+    {
+      "generation": 670,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:02.500875"
+    },
+    {
+      "generation": 680,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:03.842497"
+    },
+    {
+      "generation": 690,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:05.198584"
+    },
+    {
+      "generation": 700,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:06.543701"
+    },
+    {
+      "generation": 710,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:07.897343"
+    },
+    {
+      "generation": 720,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:09.283739"
+    },
+    {
+      "generation": 730,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:10.653672"
+    },
+    {
+      "generation": 740,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:12.008604"
+    },
+    {
+      "generation": 750,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:13.358456"
+    },
+    {
+      "generation": 760,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:14.711399"
+    },
+    {
+      "generation": 770,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:16.059744"
+    },
+    {
+      "generation": 780,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:17.411945"
+    },
+    {
+      "generation": 790,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:18.760993"
+    },
+    {
+      "generation": 800,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:20.104312"
+    },
+    {
+      "generation": 810,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:21.445335"
+    },
+    {
+      "generation": 820,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:22.766937"
+    },
+    {
+      "generation": 830,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:24.090819"
+    },
+    {
+      "generation": 840,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:25.450280"
+    },
+    {
+      "generation": 850,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:26.821987"
+    },
+    {
+      "generation": 860,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:28.201281"
+    },
+    {
+      "generation": 870,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:29.586990"
+    },
+    {
+      "generation": 880,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:30.945139"
+    },
+    {
+      "generation": 890,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:32.307747"
+    },
+    {
+      "generation": 900,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:33.678613"
+    },
+    {
+      "generation": 910,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:35.048045"
+    },
+    {
+      "generation": 920,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:36.367078"
+    },
+    {
+      "generation": 930,
+      "fitness": 930,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [],
+      "timestamp": "2026-03-25T17:57:37.740963"
+    },
+    {
+      "generation": 0,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:04:44.566588"
+    },
+    {
+      "generation": 10,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:04:45.974245"
+    },
+    {
+      "generation": 20,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:04:47.331091"
+    },
+    {
+      "generation": 30,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:04:48.693578"
+    },
+    {
+      "generation": 40,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:04:50.054236"
+    },
+    {
+      "generation": 50,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:04:51.413715"
+    },
+    {
+      "generation": 60,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:04:52.771812"
+    },
+    {
+      "generation": 70,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:04:54.116780"
+    },
+    {
+      "generation": 80,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:04:55.454080"
+    },
+    {
+      "generation": 90,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:04:56.820432"
+    },
+    {
+      "generation": 100,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:04:58.156675"
+    },
+    {
+      "generation": 110,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:04:59.517091"
+    },
+    {
+      "generation": 120,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:00.864667"
+    },
+    {
+      "generation": 130,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:02.261060"
+    },
+    {
+      "generation": 140,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:03.640272"
+    },
+    {
+      "generation": 150,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:05.102672"
+    },
+    {
+      "generation": 160,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:06.566469"
+    },
+    {
+      "generation": 170,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:08.034582"
+    },
+    {
+      "generation": 180,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:09.524296"
+    },
+    {
+      "generation": 190,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:10.975493"
+    },
+    {
+      "generation": 200,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:12.413587"
+    },
+    {
+      "generation": 210,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:13.877650"
+    },
+    {
+      "generation": 220,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:15.367532"
+    },
+    {
+      "generation": 230,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:16.748748"
+    },
+    {
+      "generation": 240,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:18.111948"
+    },
+    {
+      "generation": 250,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:19.463646"
+    },
+    {
+      "generation": 260,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:20.832456"
+    },
+    {
+      "generation": 270,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:22.190819"
+    },
+    {
+      "generation": 280,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:23.549109"
+    },
+    {
+      "generation": 290,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:24.901328"
+    },
+    {
+      "generation": 300,
+      "fitness": 570,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01"
+      ],
+      "timestamp": "2026-03-25T18:05:26.279746"
+    },
+    {
+      "generation": 0,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:42:40.314045"
+    },
+    {
+      "generation": 10,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:42:41.816540"
+    },
+    {
+      "generation": 20,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:42:43.251586"
+    },
+    {
+      "generation": 30,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:42:44.707370"
+    },
+    {
+      "generation": 40,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:42:46.289291"
+    },
+    {
+      "generation": 50,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:42:47.741328"
+    },
+    {
+      "generation": 60,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:42:49.164549"
+    },
+    {
+      "generation": 70,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:42:50.600618"
+    },
+    {
+      "generation": 80,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:42:52.063339"
+    },
+    {
+      "generation": 90,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:42:53.546426"
+    },
+    {
+      "generation": 100,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:42:54.985585"
+    },
+    {
+      "generation": 110,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:42:56.430763"
+    },
+    {
+      "generation": 120,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:42:57.877980"
+    },
+    {
+      "generation": 130,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:42:59.345812"
+    },
+    {
+      "generation": 140,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:00.838587"
+    },
+    {
+      "generation": 150,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:02.301010"
+    },
+    {
+      "generation": 160,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:03.752605"
+    },
+    {
+      "generation": 170,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:05.243392"
+    },
+    {
+      "generation": 180,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:06.706409"
+    },
+    {
+      "generation": 190,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:08.215461"
+    },
+    {
+      "generation": 200,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:09.691603"
+    },
+    {
+      "generation": 210,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:11.132503"
+    },
+    {
+      "generation": 220,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:12.616313"
+    },
+    {
+      "generation": 230,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:14.055753"
+    },
+    {
+      "generation": 240,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:15.465093"
+    },
+    {
+      "generation": 250,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:16.896850"
+    },
+    {
+      "generation": 260,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:18.322979"
+    },
+    {
+      "generation": 270,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:19.735753"
+    },
+    {
+      "generation": 280,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:21.144121"
+    },
+    {
+      "generation": 290,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:22.556356"
+    },
+    {
+      "generation": 300,
+      "fitness": 460,
+      "shifts_per_emp": [
+        9,
+        9,
+        8,
+        10,
+        10,
+        10
+      ],
+      "violations": [
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T2-05 và T3-01",
+        "Trần Thị Bình làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T4-05 và T5-01"
+      ],
+      "timestamp": "2026-03-25T20:43:23.996880"
+    },
+    {
+      "generation": 0,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        10,
+        10,
+        9,
+        8,
+        9
+      ],
+      "violations": [
+        "Lê Văn Cường làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Nguyễn Văn An không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:53:57.426002"
+    },
+    {
+      "generation": 10,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        10,
+        10,
+        9,
+        8,
+        9
+      ],
+      "violations": [
+        "Lê Văn Cường làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Nguyễn Văn An không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:53:58.823673"
+    },
+    {
+      "generation": 20,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        10,
+        10,
+        9,
+        8,
+        9
+      ],
+      "violations": [
+        "Lê Văn Cường làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Nguyễn Văn An không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:00.212062"
+    },
+    {
+      "generation": 30,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        10,
+        10,
+        9,
+        8,
+        9
+      ],
+      "violations": [
+        "Lê Văn Cường làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Nguyễn Văn An không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:01.682247"
+    },
+    {
+      "generation": 40,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        10,
+        10,
+        9,
+        8,
+        9
+      ],
+      "violations": [
+        "Lê Văn Cường làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Nguyễn Văn An không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:03.091859"
+    },
+    {
+      "generation": 50,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        10,
+        10,
+        9,
+        8,
+        9
+      ],
+      "violations": [
+        "Lê Văn Cường làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Nguyễn Văn An không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:04.486288"
+    },
+    {
+      "generation": 60,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        10,
+        10,
+        9,
+        8,
+        9
+      ],
+      "violations": [
+        "Lê Văn Cường làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Nguyễn Văn An không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:05.933829"
+    },
+    {
+      "generation": 70,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        10,
+        10,
+        9,
+        8,
+        9
+      ],
+      "violations": [
+        "Lê Văn Cường làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Nguyễn Văn An không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:07.403610"
+    },
+    {
+      "generation": 80,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        10,
+        10,
+        9,
+        8,
+        9
+      ],
+      "violations": [
+        "Lê Văn Cường làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Nguyễn Văn An không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:08.907382"
+    },
+    {
+      "generation": 90,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        10,
+        10,
+        9,
+        8,
+        9
+      ],
+      "violations": [
+        "Lê Văn Cường làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Nguyễn Văn An không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:10.335641"
+    },
+    {
+      "generation": 100,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        10,
+        10,
+        9,
+        8,
+        9
+      ],
+      "violations": [
+        "Lê Văn Cường làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Nguyễn Văn An không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:11.824761"
+    },
+    {
+      "generation": 110,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        10,
+        10,
+        9,
+        8,
+        9
+      ],
+      "violations": [
+        "Lê Văn Cường làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Nguyễn Văn An không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:13.252824"
+    },
+    {
+      "generation": 120,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        10,
+        10,
+        9,
+        8,
+        9
+      ],
+      "violations": [
+        "Lê Văn Cường làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Nguyễn Văn An không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:14.675340"
+    },
+    {
+      "generation": 130,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        10,
+        9,
+        8,
+        9,
+        10
+      ],
+      "violations": [
+        "Nguyễn Văn An làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Ca phụ T2-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:16.057468"
+    },
+    {
+      "generation": 140,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        10,
+        9,
+        8,
+        9,
+        10
+      ],
+      "violations": [
+        "Nguyễn Văn An làm 2 ca chính liên tiếp xuyên ngày: T7-05 và CN-01",
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T5-05 và T6-01",
+        "Ca phụ T2-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:17.472248"
+    },
+    {
+      "generation": 150,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:18.860454"
+    },
+    {
+      "generation": 160,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:20.275446"
+    },
+    {
+      "generation": 170,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:21.714577"
+    },
+    {
+      "generation": 180,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:23.193393"
+    },
+    {
+      "generation": 190,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:25.147426"
+    },
+    {
+      "generation": 200,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:29.027468"
+    },
+    {
+      "generation": 210,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:32.963576"
+    },
+    {
+      "generation": 220,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:36.892845"
+    },
+    {
+      "generation": 230,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:41.346428"
+    },
+    {
+      "generation": 240,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:45.610623"
+    },
+    {
+      "generation": 250,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:49.879322"
+    },
+    {
+      "generation": 260,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:54.143072"
+    },
+    {
+      "generation": 270,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:54:58.645517"
+    },
+    {
+      "generation": 280,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:55:02.999341"
+    },
+    {
+      "generation": 290,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:55:07.144335"
+    },
+    {
+      "generation": 300,
+      "fitness": 400,
+      "shifts_per_emp": [
+        10,
+        8,
+        9,
+        10,
+        10,
+        9
+      ],
+      "violations": [
+        "Võ Thị Phượng làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Ca phụ T2-02: Nguyễn Văn An không làm ca chính trước/sau",
+        "Ca phụ CN-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-03-26T12:55:08.581528"
+    },
+    {
+      "generation": 0,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:39:52.286139"
+    },
+    {
+      "generation": 10,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:39:53.980496"
+    },
+    {
+      "generation": 20,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:39:55.706695"
+    },
+    {
+      "generation": 30,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:39:57.367050"
+    },
+    {
+      "generation": 40,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:39:59.035946"
+    },
+    {
+      "generation": 50,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:00.748909"
+    },
+    {
+      "generation": 60,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:02.394612"
+    },
+    {
+      "generation": 70,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:04.066265"
+    },
+    {
+      "generation": 80,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:05.689374"
+    },
+    {
+      "generation": 90,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:07.382885"
+    },
+    {
+      "generation": 100,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:09.106328"
+    },
+    {
+      "generation": 110,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:10.814010"
+    },
+    {
+      "generation": 120,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:12.485909"
+    },
+    {
+      "generation": 130,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:14.162908"
+    },
+    {
+      "generation": 140,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:15.856210"
+    },
+    {
+      "generation": 150,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:17.701179"
+    },
+    {
+      "generation": 160,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:19.455847"
+    },
+    {
+      "generation": 170,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:21.126081"
+    },
+    {
+      "generation": 180,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:22.759475"
+    },
+    {
+      "generation": 190,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:24.425808"
+    },
+    {
+      "generation": 200,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:26.013613"
+    },
+    {
+      "generation": 210,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:27.681807"
+    },
+    {
+      "generation": 220,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:29.327769"
+    },
+    {
+      "generation": 230,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:30.947015"
+    },
+    {
+      "generation": 240,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:32.557938"
+    },
+    {
+      "generation": 250,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:34.230334"
+    },
+    {
+      "generation": 260,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:35.879120"
+    },
+    {
+      "generation": 270,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:37.542188"
+    },
+    {
+      "generation": 280,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:39.188885"
+    },
+    {
+      "generation": 290,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:40.855709"
+    },
+    {
+      "generation": 300,
+      "fitness": 330,
+      "shifts_per_emp": [
+        10,
+        10,
+        8,
+        10,
+        9,
+        9
+      ],
+      "violations": [
+        "Phạm Thị Dung làm 2 ca chính liên tiếp xuyên ngày: T6-05 và T7-01",
+        "Hoàng Văn Em làm 2 ca chính liên tiếp xuyên ngày: T3-05 và T4-01",
+        "Ca phụ T6-04: Võ Thị Phượng không làm ca chính trước/sau"
+      ],
+      "timestamp": "2026-04-03T14:40:42.676614"
+    }
+  ],
+  "adjustment_history": [
+    {
+      "type": "support_continuity",
+      "shift": "T3-04",
+      "from": "Phạm Thị Dung",
+      "to": "Nguyễn Văn An"
+    },
+    {
+      "type": "support_continuity",
+      "shift": "T4-02",
+      "from": "Võ Thị Phượng",
+      "to": "Nguyễn Văn An"
+    },
+    {
+      "type": "support_continuity",
+      "shift": "T4-04",
+      "from": "Trần Thị Bình",
+      "to": "Phạm Thị Dung"
+    },
+    {
+      "type": "support_continuity",
+      "shift": "T7-04",
+      "from": "Lê Văn Cường",
+      "to": "Trần Thị Bình"
+    },
+    {
+      "type": "support_continuity",
+      "shift": "T5-04",
+      "from": "Trần Thị Bình",
+      "to": "Lê Văn Cường"
+    },
+    {
+      "type": "support_continuity",
+      "shift": "T6-04",
+      "from": "Nguyễn Văn An",
+      "to": "Trần Thị Bình"
+    },
+    {
+      "type": "support_continuity",
+      "shift": "T3-04",
+      "from": "Võ Thị Phượng",
+      "to": "Nguyễn Văn An"
+    }
+  ],
+  "performance_history": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    80,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    280,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    365.0,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    860,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    60,
+    220.0,
+    330.0,
+    450.0,
+    695.0,
+    785.0,
+    795.0,
+    830,
+    840,
+    840,
+    850,
+    850,
+    850,
+    860,
+    860,
+    860,
+    870,
+    870,
+    880,
+    880,
+    880,
+    880,
+    890,
+    900,
+    900,
+    900,
+    900,
+    910,
+    910,
+    910,
+    910,
+    910,
+    910,
+    910,
+    910,
+    910,
+    910,
+    910,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    920,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    930,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    570,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    460,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    400,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330,
+    330
+  ],
+  "current_params": {
+    "mutation_rate": 0.3,
+    "crossover_rate": 0.85,
+    "weights": {
+      "min_shift": 300,
+      "max_shift": 400,
+      "staff_count": 200,
+      "skill": 100,
+      "continuity": 30,
+      "preference": 10,
+      "balance": 15,
+      "main_to_support": 150,
+      "support_continuity": 200,
+      "consecutive_main": 100
+    }
+  },
+  "long_term_memory": {
+    "best_fitness_ever": 930,
+    "common_violations": {
+      "Trần Thị Bình làm 2 ca chính liên tiếp": 217,
+      "Lê Văn Cường làm 2 ca chính liên tiếp": 11,
+      "Nguyễn Văn An vượt 1": 20,
+      "Nguyễn Văn An làm 2 ca chính liên tiếp": 186,
+      "Phạm Thị Dung làm 2 ca chính liên tiếp": 31
+    },
+    "employee_patterns": {},
+    "shift_patterns": {}
+  },
+  "last_update": "2026-04-03T14:42:45.505884"
+}
